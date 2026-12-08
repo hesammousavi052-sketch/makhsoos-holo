@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9dce8">
+<title>مخصوص هلو 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(145deg,#fff5f8,#fce2ec 55%,#f8d5e5);color:#684653;padding:24px 14px;display:flex;justify-content:center;align-items:center}
+main{width:min(100%,560px);background:#fffafc;border:1px solid #f5d5e2;border-radius:26px;padding:26px 20px;box-shadow:0 12px 40px #bd789326}
+h1{text-align:center;color:#c05d85;margin:4px 0 8px;font-size:27px}.intro{text-align:center;color:#946a7a;margin:0 0 24px;line-height:1.9}
+.question{background:#fff;border:1px solid #f3dce6;border-radius:18px;padding:17px;margin:14px 0}
+.question h2{font-size:16px;margin:0 0 13px;color:#86556a}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+label{display:block;cursor:pointer}
+input{position:absolute;opacity:0}
+.choice{display:block;text-align:center;padding:12px 8px;border:1px solid #efd1de;border-radius:13px;background:#fff8fb;font-size:14px;transition:.15s}
+input:checked+.choice{background:#f8dce8;border-color:#d77da0;color:#9b4168;box-shadow:inset 0 0 0 1px #d77da0}
+button{width:100%;border:0;border-radius:15px;padding:15px;background:#d77da0;color:white;font-size:16px;font-weight:bold;margin-top:12px;cursor:pointer}
+#finish{display:none;text-align:center;padding:18px 8px;line-height:2;font-size:18px;color:#a84e75}
+.small{font-size:12px;color:#ad8796;text-align:center;margin-top:14px}
+@media(max-width:380px){.options{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>مخصوص هلو 💗</h1>
+<p class="intro">بالاخره خودِ هلو اومد! 🌸<br>این صفحه فقط برای توئه؛ با خیال راحت جواب بده.</p>
+<form id="quiz">
+<section class="question"><h2>۱. کدوم حس رو بیشتر دوست داری؟</h2><div class="options">
+<label><input type="radio" name="q1" required><span class="choice">آرامش</span></label>
+<label><input type="radio" name="q1"><span class="choice">هیجان</span></label>
+<label><input type="radio" name="q1"><span class="choice">دلتنگی</span></label>
+<label><input type="radio" name="q1"><span class="choice">خوشحالی</span></label>
+</div></section>
+<section class="question"><h2>۲. اگه الان می‌تونستی هرجا باشی، کجا رو انتخاب می‌کردی؟</h2><div class="options">
+<label><input type="radio" name="q2" required><span class="choice">کنار دریا</span></label>
+<label><input type="radio" name="q2"><span class="choice">وسط جنگل</span></label>
+<label><input type="radio" name="q2"><span class="choice">توی یه شهر ناشناس</span></label>
+<label><input type="radio" name="q2"><span class="choice">توی اتاق خودم</span></label>
+</div></section>
+<section class="question"><h2>۳. کدوم هدیه بیشتر خوشحالت می‌کنه؟</h2><div class="options">
+<label><input type="radio" name="q3" required><span class="choice">یه نامه‌ی دست‌نویس</span></label>
+<label><input type="radio" name="q3"><span class="choice">یه دسته گل</span></label>
+<label><input type="radio" name="q3"><span class="choice">یه سورپرایز غیرمنتظره</span></label>
+<label><input type="radio" name="q3"><span class="choice">یه خاطره‌ی قشنگ</span></label>
+</div></section>
+<section class="question"><h2>۴. کدوم دنیا رو انتخاب می‌کنی؟</h2><div class="options">
+<label><input type="radio" name="q4" required><span class="choice">دنیای پر از جادو</span></label>
+<label><input type="radio" name="q4"><span class="choice">دنیای بدون غم</span></label>
+<label><input type="radio" name="q4"><span class="choice">دنیای پر از ماجراجویی</span></label>
+<label><input type="radio" name="q4"><span class="choice">دنیای پر از اتفاق‌های غیرمنتظره ✨</span></label>
+</div></section>
+<section class="question"><h2>۵. اولین چیزی که درباره من به ذهنت میاد چیه؟</h2><div class="options">
+<label><input type="radio" name="q5" required><span class="choice">مهربون</span></label>
+<label><input type="radio" name="q5"><span class="choice">شیطون و بامزه</span></label>
+<label><input type="radio" name="q5"><span class="choice">مرموز</span></label>
+<label><input type="radio" name="q5"><span class="choice">دوست‌داشتنی</span></label>
+</div></section>
+<section class="question"><h2>۶. از صحبت کردن با من چه حسی داری؟</h2><div class="options">
+<label><input type="radio" name="q6" required><span class="choice">خیلی خوبه</span></label>
+<label><input type="radio" name="q6"><span class="choice">حس آرامش دارم</span></label>
+<label><input type="radio" name="q6"><span class="choice">خنده‌دار و سرگرم‌کننده‌ست</span></label>
+<label><input type="radio" name="q6"><span class="choice">فرقی نداره</span></label>
+</div></section>
+<button type="submit">تموم شد 💗</button>
+</form>
+<div id="finish">هلو، تو برام اندازه یه خواهر مهمی ❤️<br><span style="font-size:15px">خواستم فقط یه لبخند کوچولو روی لبت بیارم.</span></div>
+<p class="small">جواب‌ها ذخیره یا ارسال نمی‌شن.</p>
+</main>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+ e.preventDefault();
+ this.style.display='none';
+ document.getElementById('finish').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body></html>
